@@ -1,0 +1,86 @@
+[
+  {
+    "iso27001_2022": "A.5.1",
+    "iso27001_title": "Policies for information security",
+    "nist_csf_2_0": "GV.OC-01 / GV.PO-01",
+    "dora": "Art. 5-6 (ICT risk management framework)"
+  },
+  {
+    "iso27001_2022": "A.5.7",
+    "iso27001_title": "Threat intelligence",
+    "nist_csf_2_0": "ID.RA-02",
+    "dora": "Art. 13 (learning and evolving)"
+  },
+  {
+    "iso27001_2022": "A.5.19",
+    "iso27001_title": "Information security in supplier relationships",
+    "nist_csf_2_0": "GV.SC-01..10",
+    "dora": "Art. 28-30 (ICT third-party risk)"
+  },
+  {
+    "iso27001_2022": "A.5.24",
+    "iso27001_title": "Information security incident management planning",
+    "nist_csf_2_0": "RS.MA-01",
+    "dora": "Art. 17-23 (incident management & reporting)"
+  },
+  {
+    "iso27001_2022": "A.5.31",
+    "iso27001_title": "Legal, statutory, regulatory and contractual requirements",
+    "nist_csf_2_0": "GV.OC-03",
+    "dora": "Art. 5 (governance) / Art. 28 (contracts)"
+  },
+  {
+    "iso27001_2022": "A.6.3",
+    "iso27001_title": "Information security awareness, education and training",
+    "nist_csf_2_0": "PR.AT-01",
+    "dora": "Art. 13(6) (security awareness)"
+  },
+  {
+    "iso27001_2022": "A.8.2",
+    "iso27001_title": "Privileged access rights",
+    "nist_csf_2_0": "PR.AA-05",
+    "dora": "Art. 9 (protection & prevention)"
+  },
+  {
+    "iso27001_2022": "A.8.5",
+    "iso27001_title": "Secure authentication",
+    "nist_csf_2_0": "PR.AA-03",
+    "dora": "Art. 9 (protection & prevention)"
+  },
+  {
+    "iso27001_2022": "A.8.8",
+    "iso27001_title": "Management of technical vulnerabilities",
+    "nist_csf_2_0": "ID.RA-01 / ID.IM-02",
+    "dora": "Art. 9 / Art. 24-27 (testing)"
+  },
+  {
+    "iso27001_2022": "A.8.9",
+    "iso27001_title": "Configuration management",
+    "nist_csf_2_0": "PR.PS-01",
+    "dora": "Art. 9 (protection & prevention)"
+  },
+  {
+    "iso27001_2022": "A.8.13",
+    "iso27001_title": "Information backup",
+    "nist_csf_2_0": "PR.DS-11 / RC.RP-01",
+    "dora": "Art. 12 (backup & recovery)"
+  },
+  {
+    "iso27001_2022": "A.8.15",
+    "iso27001_title": "Logging",
+    "nist_csf_2_0": "PR.PS-04 / DE.CM-03",
+    "dora": "Art. 10 (detection)"
+  },
+  {
+    "iso27001_2022": "A.8.24",
+    "iso27001_title": "Use of cryptography",
+    "nist_csf_2_0": "PR.DS-01 / PR.DS-02",
+    "dora": "Art. 9 (protection & prevention)"
+  },
+  {
+    "iso27001_2022": "A.8.34",
+    "iso27001_title": "Protection of information systems during audit testing",
+    "nist_csf_2_0": "ID.IM-02",
+    "dora": "Art. 24-27 (resilience testing, TLPT)"
+  }
+]
