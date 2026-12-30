@@ -1,0 +1,15 @@
+iso27001_2022,iso27001_title,nist_csf_2_0,dora
+A.5.1,Policies for information security,GV.OC-01 / GV.PO-01,Art. 5-6 (ICT risk management framework)
+A.5.7,Threat intelligence,ID.RA-02,Art. 13 (learning and evolving)
+A.5.19,Information security in supplier relationships,GV.SC-01..10,Art. 28-30 (ICT third-party risk)
+A.5.24,Information security incident management planning,RS.MA-01,Art. 17-23 (incident management & reporting)
+A.5.31,"Legal, statutory, regulatory and contractual requirements",GV.OC-03,Art. 5 (governance) / Art. 28 (contracts)
+A.6.3,"Information security awareness, education and training",PR.AT-01,Art. 13(6) (security awareness)
+A.8.2,Privileged access rights,PR.AA-05,Art. 9 (protection & prevention)
+A.8.5,Secure authentication,PR.AA-03,Art. 9 (protection & prevention)
+A.8.8,Management of technical vulnerabilities,ID.RA-01 / ID.IM-02,Art. 9 / Art. 24-27 (testing)
+A.8.9,Configuration management,PR.PS-01,Art. 9 (protection & prevention)
+A.8.13,Information backup,PR.DS-11 / RC.RP-01,Art. 12 (backup & recovery)
+A.8.15,Logging,PR.PS-04 / DE.CM-03,Art. 10 (detection)
+A.8.24,Use of cryptography,PR.DS-01 / PR.DS-02,Art. 9 (protection & prevention)
+A.8.34,Protection of information systems during audit testing,ID.IM-02,"Art. 24-27 (resilience testing, TLPT)"
